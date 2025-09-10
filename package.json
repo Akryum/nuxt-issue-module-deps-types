@@ -1,0 +1,13 @@
+{
+  "name": "nuxt-module-deps-issue",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "pnpm -r --filter \"my-module*\" run dev:prepare && pnpm -r --filter \"my-module*\" run prepack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0"
+}
